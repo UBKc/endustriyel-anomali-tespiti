@@ -1,0 +1,324 @@
+{
+  "bottle": {
+    "broken_large": {
+      "adet": 20,
+      "goruntu_auroc": 1.0
+    },
+    "broken_small": {
+      "adet": 22,
+      "goruntu_auroc": 1.0
+    },
+    "contamination": {
+      "adet": 21,
+      "goruntu_auroc": 1.0
+    }
+  },
+  "cable": {
+    "bent_wire": {
+      "adet": 13,
+      "goruntu_auroc": 1.0
+    },
+    "cable_swap": {
+      "adet": 12,
+      "goruntu_auroc": 0.997
+    },
+    "combined": {
+      "adet": 11,
+      "goruntu_auroc": 1.0
+    },
+    "cut_inner_insulation": {
+      "adet": 14,
+      "goruntu_auroc": 1.0
+    },
+    "cut_outer_insulation": {
+      "adet": 10,
+      "goruntu_auroc": 1.0
+    },
+    "missing_cable": {
+      "adet": 12,
+      "goruntu_auroc": 1.0
+    },
+    "missing_wire": {
+      "adet": 10,
+      "goruntu_auroc": 1.0
+    },
+    "poke_insulation": {
+      "adet": 10,
+      "goruntu_auroc": 0.99
+    }
+  },
+  "capsule": {
+    "crack": {
+      "adet": 23,
+      "goruntu_auroc": 0.991
+    },
+    "faulty_imprint": {
+      "adet": 22,
+      "goruntu_auroc": 0.972
+    },
+    "poke": {
+      "adet": 21,
+      "goruntu_auroc": 0.979
+    },
+    "scratch": {
+      "adet": 23,
+      "goruntu_auroc": 0.947
+    },
+    "squeeze": {
+      "adet": 20,
+      "goruntu_auroc": 1.0
+    }
+  },
+  "carpet": {
+    "color": {
+      "adet": 19,
+      "goruntu_auroc": 1.0
+    },
+    "cut": {
+      "adet": 17,
+      "goruntu_auroc": 1.0
+    },
+    "hole": {
+      "adet": 17,
+      "goruntu_auroc": 0.996
+    },
+    "metal_contamination": {
+      "adet": 17,
+      "goruntu_auroc": 0.977
+    },
+    "thread": {
+      "adet": 19,
+      "goruntu_auroc": 0.979
+    }
+  },
+  "grid": {
+    "bent": {
+      "adet": 12,
+      "goruntu_auroc": 1.0
+    },
+    "broken": {
+      "adet": 12,
+      "goruntu_auroc": 1.0
+    },
+    "glue": {
+      "adet": 11,
+      "goruntu_auroc": 0.905
+    },
+    "metal_contamination": {
+      "adet": 11,
+      "goruntu_auroc": 1.0
+    },
+    "thread": {
+      "adet": 11,
+      "goruntu_auroc": 0.991
+    }
+  },
+  "hazelnut": {
+    "crack": {
+      "adet": 18,
+      "goruntu_auroc": 1.0
+    },
+    "cut": {
+      "adet": 17,
+      "goruntu_auroc": 1.0
+    },
+    "hole": {
+      "adet": 18,
+      "goruntu_auroc": 1.0
+    },
+    "print": {
+      "adet": 17,
+      "goruntu_auroc": 1.0
+    }
+  },
+  "leather": {
+    "color": {
+      "adet": 19,
+      "goruntu_auroc": 1.0
+    },
+    "cut": {
+      "adet": 19,
+      "goruntu_auroc": 1.0
+    },
+    "fold": {
+      "adet": 17,
+      "goruntu_auroc": 1.0
+    },
+    "glue": {
+      "adet": 19,
+      "goruntu_auroc": 1.0
+    },
+    "poke": {
+      "adet": 18,
+      "goruntu_auroc": 1.0
+    }
+  },
+  "metal_nut": {
+    "bent": {
+      "adet": 25,
+      "goruntu_auroc": 0.998
+    },
+    "color": {
+      "adet": 22,
+      "goruntu_auroc": 1.0
+    },
+    "flip": {
+      "adet": 23,
+      "goruntu_auroc": 1.0
+    },
+    "scratch": {
+      "adet": 23,
+      "goruntu_auroc": 0.996
+    }
+  },
+  "pill": {
+    "color": {
+      "adet": 25,
+      "goruntu_auroc": 0.926
+    },
+    "combined": {
+      "adet": 17,
+      "goruntu_auroc": 0.993
+    },
+    "contamination": {
+      "adet": 21,
+      "goruntu_auroc": 0.974
+    },
+    "crack": {
+      "adet": 26,
+      "goruntu_auroc": 0.846
+    },
+    "faulty_imprint": {
+      "adet": 19,
+      "goruntu_auroc": 0.98
+    },
+    "pill_type": {
+      "adet": 9,
+      "goruntu_auroc": 1.0
+    },
+    "scratch": {
+      "adet": 24,
+      "goruntu_auroc": 0.97
+    }
+  },
+  "screw": {
+    "manipulated_front": {
+      "adet": 24,
+      "goruntu_auroc": 0.941
+    },
+    "scratch_head": {
+      "adet": 24,
+      "goruntu_auroc": 0.949
+    },
+    "scratch_neck": {
+      "adet": 25,
+      "goruntu_auroc": 0.989
+    },
+    "thread_side": {
+      "adet": 23,
+      "goruntu_auroc": 0.935
+    },
+    "thread_top": {
+      "adet": 23,
+      "goruntu_auroc": 0.992
+    }
+  },
+  "tile": {
+    "crack": {
+      "adet": 17,
+      "goruntu_auroc": 1.0
+    },
+    "glue_strip": {
+      "adet": 18,
+      "goruntu_auroc": 1.0
+    },
+    "gray_stroke": {
+      "adet": 16,
+      "goruntu_auroc": 0.919
+    },
+    "oil": {
+      "adet": 18,
+      "goruntu_auroc": 1.0
+    },
+    "rough": {
+      "adet": 15,
+      "goruntu_auroc": 1.0
+    }
+  },
+  "toothbrush": {
+    "defective": {
+      "adet": 30,
+      "goruntu_auroc": 0.994
+    }
+  },
+  "transistor": {
+    "bent_lead": {
+      "adet": 10,
+      "goruntu_auroc": 0.998
+    },
+    "cut_lead": {
+      "adet": 10,
+      "goruntu_auroc": 1.0
+    },
+    "damaged_case": {
+      "adet": 10,
+      "goruntu_auroc": 1.0
+    },
+    "misplaced": {
+      "adet": 10,
+      "goruntu_auroc": 1.0
+    }
+  },
+  "wood": {
+    "color": {
+      "adet": 8,
+      "goruntu_auroc": 1.0
+    },
+    "combined": {
+      "adet": 11,
+      "goruntu_auroc": 1.0
+    },
+    "hole": {
+      "adet": 10,
+      "goruntu_auroc": 0.979
+    },
+    "liquid": {
+      "adet": 10,
+      "goruntu_auroc": 1.0
+    },
+    "scratch": {
+      "adet": 21,
+      "goruntu_auroc": 0.985
+    }
+  },
+  "zipper": {
+    "broken_teeth": {
+      "adet": 19,
+      "goruntu_auroc": 0.992
+    },
+    "combined": {
+      "adet": 16,
+      "goruntu_auroc": 1.0
+    },
+    "fabric_border": {
+      "adet": 17,
+      "goruntu_auroc": 1.0
+    },
+    "fabric_interior": {
+      "adet": 16,
+      "goruntu_auroc": 0.984
+    },
+    "rough": {
+      "adet": 17,
+      "goruntu_auroc": 1.0
+    },
+    "split_teeth": {
+      "adet": 18,
+      "goruntu_auroc": 0.998
+    },
+    "squeezed_teeth": {
+      "adet": 16,
+      "goruntu_auroc": 0.99
+    }
+  }
+}

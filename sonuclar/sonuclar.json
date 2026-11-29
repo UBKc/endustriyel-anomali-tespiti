@@ -1,0 +1,167 @@
+{
+  "bottle": {
+    "goruntu_auroc": 1.0,
+    "piksel_auroc": 0.9834,
+    "egitim_goruntu": 209,
+    "test_goruntu": 83,
+    "hatali_test": 63,
+    "tum_yama": 163856,
+    "banka_yama": 16385,
+    "egitim_sn": 75.6,
+    "cikarim_ms": 18.5
+  },
+  "cable": {
+    "goruntu_auroc": 0.9985,
+    "piksel_auroc": 0.9858,
+    "egitim_goruntu": 224,
+    "test_goruntu": 150,
+    "hatali_test": 92,
+    "tum_yama": 175616,
+    "banka_yama": 17561,
+    "egitim_sn": 90.0,
+    "cikarim_ms": 23.5
+  },
+  "capsule": {
+    "goruntu_auroc": 0.9773,
+    "piksel_auroc": 0.9871,
+    "egitim_goruntu": 219,
+    "test_goruntu": 132,
+    "hatali_test": 109,
+    "tum_yama": 171696,
+    "banka_yama": 17169,
+    "egitim_sn": 85.8,
+    "cikarim_ms": 22.5
+  },
+  "carpet": {
+    "goruntu_auroc": 0.9904,
+    "piksel_auroc": 0.9881,
+    "egitim_goruntu": 280,
+    "test_goruntu": 117,
+    "hatali_test": 89,
+    "tum_yama": 219520,
+    "banka_yama": 21952,
+    "egitim_sn": 135.9,
+    "cikarim_ms": 24.0
+  },
+  "grid": {
+    "goruntu_auroc": 0.9799,
+    "piksel_auroc": 0.9775,
+    "egitim_goruntu": 264,
+    "test_goruntu": 78,
+    "hatali_test": 57,
+    "tum_yama": 206976,
+    "banka_yama": 20697,
+    "egitim_sn": 116.9,
+    "cikarim_ms": 20.2
+  },
+  "hazelnut": {
+    "goruntu_auroc": 1.0,
+    "piksel_auroc": 0.9839,
+    "egitim_goruntu": 391,
+    "test_goruntu": 110,
+    "hatali_test": 70,
+    "tum_yama": 306544,
+    "banka_yama": 30654,
+    "egitim_sn": 256.1,
+    "cikarim_ms": 26.7
+  },
+  "leather": {
+    "goruntu_auroc": 1.0,
+    "piksel_auroc": 0.9902,
+    "egitim_goruntu": 245,
+    "test_goruntu": 124,
+    "hatali_test": 92,
+    "tum_yama": 192080,
+    "banka_yama": 19208,
+    "egitim_sn": 104.8,
+    "cikarim_ms": 22.6
+  },
+  "metal_nut": {
+    "goruntu_auroc": 0.9985,
+    "piksel_auroc": 0.9855,
+    "egitim_goruntu": 220,
+    "test_goruntu": 115,
+    "hatali_test": 93,
+    "tum_yama": 172480,
+    "banka_yama": 17248,
+    "egitim_sn": 82.2,
+    "cikarim_ms": 18.1
+  },
+  "pill": {
+    "goruntu_auroc": 0.946,
+    "piksel_auroc": 0.976,
+    "egitim_goruntu": 267,
+    "test_goruntu": 167,
+    "hatali_test": 141,
+    "tum_yama": 209328,
+    "banka_yama": 20932,
+    "egitim_sn": 120.6,
+    "cikarim_ms": 20.8
+  },
+  "screw": {
+    "goruntu_auroc": 0.9615,
+    "piksel_auroc": 0.9888,
+    "egitim_goruntu": 320,
+    "test_goruntu": 160,
+    "hatali_test": 119,
+    "tum_yama": 250880,
+    "banka_yama": 25088,
+    "egitim_sn": 169.2,
+    "cikarim_ms": 22.4
+  },
+  "tile": {
+    "goruntu_auroc": 0.9845,
+    "piksel_auroc": 0.9523,
+    "egitim_goruntu": 230,
+    "test_goruntu": 117,
+    "hatali_test": 84,
+    "tum_yama": 180320,
+    "banka_yama": 18032,
+    "egitim_sn": 91.7,
+    "cikarim_ms": 20.0
+  },
+  "toothbrush": {
+    "goruntu_auroc": 0.9944,
+    "piksel_auroc": 0.9869,
+    "egitim_goruntu": 60,
+    "test_goruntu": 42,
+    "hatali_test": 30,
+    "tum_yama": 47040,
+    "banka_yama": 4704,
+    "egitim_sn": 8.9,
+    "cikarim_ms": 12.1
+  },
+  "transistor": {
+    "goruntu_auroc": 0.9996,
+    "piksel_auroc": 0.9773,
+    "egitim_goruntu": 213,
+    "test_goruntu": 100,
+    "hatali_test": 40,
+    "tum_yama": 166992,
+    "banka_yama": 16699,
+    "egitim_sn": 82.0,
+    "cikarim_ms": 21.5
+  },
+  "wood": {
+    "goruntu_auroc": 0.9912,
+    "piksel_auroc": 0.9369,
+    "egitim_goruntu": 247,
+    "test_goruntu": 79,
+    "hatali_test": 60,
+    "tum_yama": 193648,
+    "banka_yama": 19364,
+    "egitim_sn": 108.1,
+    "cikarim_ms": 22.1
+  },
+  "zipper": {
+    "goruntu_auroc": 0.995,
+    "piksel_auroc": 0.9828,
+    "egitim_goruntu": 240,
+    "test_goruntu": 151,
+    "hatali_test": 119,
+    "tum_yama": 188160,
+    "banka_yama": 18816,
+    "egitim_sn": 97.3,
+    "cikarim_ms": 19.2
+  }
+}

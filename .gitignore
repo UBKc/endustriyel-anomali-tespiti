@@ -1,0 +1,4 @@
+data/
+sonuclar/*.npz
+__pycache__/
+*.pyc
