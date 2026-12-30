@@ -95,7 +95,8 @@ if __name__ == "__main__":
     dosya = cikti / "sonuclar.json"
     hepsi = json.loads(dosya.read_text()) if dosya.exists() else {}
     for k in a.kategoriler:
-        if k in hepsi:
+        # sonuclar.json repoda hazir geliyor ama haritalar gelmiyor, ikisi de varsa geciyorum
+        if k in hepsi and (cikti / (k + "_ornek.npz")).exists():
             print(k, "zaten var, geciyorum", flush=True)
             continue
         model = PatchCore(cihaz, oran=a.oran, agirlik=not a.agirliksiz)

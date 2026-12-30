@@ -62,7 +62,7 @@ Makale aynı ayarlarla (WideResNet-50, 224 piksel, 3x3 yama, %10 coreset) yakla�
 | `calistir.py` | 15 kategoride sırayla çalıştırıp AUROC ve süreleri kaydediyor |
 | `gorsel.py` | örnek görseli çiziyor |
 | `kusur_turleri.py` | her kusur türü için ayrı AUROC |
-| `veri_indir.py` | MVTec AD'yi kendi sitesindeki bağlantılardan kategori kategori indiriyor |
+| `veri_indir.py` | MVTec AD arşivlerini kategori kategori indirip `data/mvtec` altına açıyor |
 | `sonuclar/` | kategori bazında sonuçlar ve özet |
 
 ## Çalıştırma
@@ -76,7 +76,13 @@ python gorsel.py
 python kusur_turleri.py
 ```
 
-Veri seti yaklaşık 5 GB. Ekran kartı yoksa işlemcide de çalışır ama yavaş olur.
+Veri seti yaklaşık 5 GB. MVTec'in sitesi şu an Python'dan gelen indirme isteğini geri çeviriyor (403). Bu durumda arşivleri [indirme sayfasından](https://www.mvtec.com/company/research/datasets/mvtec-ad/downloads) tarayıcıyla `data/` klasörüne indirip `veri_indir.py`'yi yeniden çalıştırmak yeterli; arşivleri açıyor, sonra siliyor.
+
+Ekran kartı yoksa işlemcide de çalışır ama yavaş olur. Ekran kartıyla çalıştırmak için Windows'ta `requirements.txt`'ten **önce** PyTorch'un CUDA sürümünü kurmak gerekiyor:
+
+```
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+```
 
 ## Lisans
 

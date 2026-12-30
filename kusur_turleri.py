@@ -6,8 +6,12 @@ from sklearn.metrics import roc_auc_score
 
 # her kusur turunu sadece saglam test goruntuleriyle karsilastiriyorum, hangi kusurun zor oldugunu gormek icin
 if __name__ == "__main__":
+    dosyalar = sorted(Path("sonuclar").glob("*_ornek.npz"))
+    # harita yoksa eldeki sonucun ustune bos dosya yazmasin
+    if not dosyalar:
+        raise SystemExit("sonuclar klasorunde _ornek.npz yok, once calistir.py calismali")
     sonuc = {}
-    for f in sorted(Path("sonuclar").glob("*_ornek.npz")):
+    for f in dosyalar:
         z = np.load(f)
         tur = np.array([d.replace("\\", "/").split("/")[1] for d in z["dosya"]])
         sonuc[f.name.replace("_ornek.npz", "")] = {
